@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jabez | Designer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">J.</a>
+            <button class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">Jabez Caraballe</h1>
+                <p class="hero-title">Front-End Developer</p>
+                <p class="hero-description">I am Jabez Caraballe, a Front-End Developer, Editor, and Photographer who builds clean and responsive web designs. I combine development, editing, and photography to create creative and visually engaging content. I am passionate about improving my skills and producing quality work.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://www.facebook.com/jabez.caraballe.5" class="social-link"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-avatar">
+                    <img src="images/70.png" alt="Jabez Caraballe">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I am a passionate Front-End Designer, Video Editor, and Photographer with experience in creating modern and visually engaging digital content.</p>
+                    <p>I specialize in designing clean and responsive web interfaces while also producing high-quality edited visuals and videos. My journey started with a curiosity for design and storytelling, and today I use creative tools and techniques to deliver impactful and visually appealing content for users and clients.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">2</span>
+                            <span class="stat-label">Mockup Design</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">No Exp</span>
+                            <span class="stat-label">Fresh Graduate</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-illustration">
+                        <i class="fas fa-code"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">What i offer</h2>
+            <div class="skills-grid">
+                <div class="skill-card" data-skill="javascript" style="cursor: pointer;">
+                    <div class="skill-icon"><i class="fab fa-js"></i></div>
+                    <h3>JavaScript</h3>
+                    <p>Node.js</p>
+                </div>
+                <div class="skill-card" data-skill="python" style="cursor: pointer;">
+                    <div class="skill-icon"><i class="fab fa-python"></i></div>
+                    <h3>Python</h3>
+                    <p>Django, Flask, FastAPI</p>
+                </div>
+                <div class="skill-card" data-skill="databases" style="cursor: pointer;">
+                    <div class="skill-icon"><i class="fas fa-database"></i></div>
+                    <h3>Databases</h3>
+                    <p>MySQL, MongoDB,</p>
+                </div>
+                <div class="skill-card" data-skill="mobile" style="cursor: pointer;">
+                    <div class="skill-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>Mobile</h3>
+                    <p>React Native,</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Mockups</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Movie E-Commerce</h3>
+                        <p>Discover the latest blockbusters, timeless classics, and trending TV series all in one place. Browse your favorite movies, explore exclusive collections, and enjoy a seamless entertainment experience with our modern movie marketplace.</p>
+                        <div class="project-tags">
+                            <span>html</span>
+                            <span>JavaScript</span>
+                            <span>Css</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://sss-gilt-three.vercel.app/" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="https://github.com/trollingin2024" class="project-link"><i class="fab fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Books</h3>
+                        <p>Browse, purchase, and download eBooks with ease. Discover best-selling titles, timeless classics, and new releases in one convenient platform designed for every reader.</p>
+                        <div class="project-tags">
+                            <span>html</span>
+                            <span>JavaScript</span>
+                            <span>Css</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://ebooks-lime-omega.vercel.app/" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="https://github.com/trollingin2024" class="project-link"><i class="fab fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Makeup & Cosmetics</h3>
+                        <p>Discover premium makeup products designed to highlight your unique style. From flawless foundations and vibrant lipsticks to stunning eye palettes, find everything you need to create your perfect look.</p>
+                        <div class="project-tags">
+                            <span>html</span>
+                            <span>JavaScript</span>
+                            <span>Css</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://mockuptwo-w15d.vercel.app/" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="https://github.com/trollingin2024" class="project-link"><i class="fab fa-github"></i> Source</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="photography" class="photography">
+        <div class="container">
+            <h2 class="section-title">Photography</h2>
+            <div class="photo-grid">
+                <div class="photo-item">
+                    <img src="images/photo1.jpg" alt="Photography work 1">
+                    <div class="photo-overlay">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                </div>
+                <div class="photo-item">
+                    <img src="images/photo2.jpg" alt="Photography work 2">
+                    <div class="photo-overlay">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                </div>
+                <div class="photo-item">
+                    <img src="images/photo3.jpg" alt="Photography work 3">
+                    <div class="photo-overlay">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                </div>
+                <div class="photo-item">
+                    <img src="images/photo4.jpg" alt="Photography work 4">
+                    <div class="photo-overlay">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                </div>
+                <div class="photo-item">
+                    <img src="images/photo5.jpg" alt="Photography work 5">
+                    <div class="photo-overlay">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                </div>
+                <div class="photo-item">
+                    <img src="images/photo6.jpg" alt="Photography work 6">
+                    <div class="photo-overlay">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's work together</h3>
+                    <p>I'm currently open to new opportunities and collaborations. Whether you have a project in mind or just want to say hello, I'd love to hear from you!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>Zzzdev@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Bacolod City, PH</span>
+                        </div>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="https://github.com/trollingin2024" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="https://www.facebook.com/jabez.caraballe.5" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/challydoggo/" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+  
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-logo">
+                    <a href="#" class="logo-text">J.</a>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <a href="index.html">Portfolio</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#skills">Skills</a>
+                    </div>
+                    <div class="footer-column">
+                        <a href="#about">About</a>
+                        <a href="resume.html">Resume</a>
+                        <a href="blog.html">Blog</a>
+                    </div>
+                    <div class="footer-column">
+                        <a href="#contact">Contact</a>
+                        <a href="faq.html">FAQ</a>
+                        <a href="#contact">Hire Me</a>
+                    </div>
+                </div>
+                <div class="footer-cta">
+                    <p class="cta-small">GOT A PROJECT IN MIND?</p>
+                    <h3 class="cta-large">Let's talk</h3>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Cookies</a>
+                </div>
+                <div class="footer-socials">
+                    <a href="https://github.com/trollingin2024" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="https://www.facebook.com/jabez.caraballe.5" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/challydoggo/" class="social-link"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="skill-modal" id="skillModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <i class="fab fa-js"></i>
+                </div>
+                <h3>JavaScript</h3>
+            </div>
+            <div class="modal-body">
+                <p>JavaScript is a versatile programming language that powers the modern web. I specialize in:</p>
+                <ul>
+                    <li><strong>ES6+ Features:</strong> Arrow functions, destructuring, async/await, modules</li>
+                    <li><strong>TypeScript:</strong> Type-safe development with interfaces and generics</li>
+                    <li><strong>Node.js:</strong> Server-side JavaScript and API development</li>
+                    <li><strong>DOM Manipulation:</strong> Creating interactive web experiences</li>
+                    <li><strong>Modern Frameworks:</strong> React, Vue, and Next.js expertise</li>
+                </ul>
+                <p>I use JavaScript to build everything from simple interactive websites to complex full-stack applications with real-time features.</p>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="skill-modal" id="pythonModal">
+        <div class="modal-content">
+            <button class="modal-close" data-modal="pythonModal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <i class="fab fa-python"></i>
+                </div>
+                <h3>Python</h3>
+            </div>
+            <div class="modal-body">
+                <p>Python is a powerful, versatile language perfect for web development, data science, and automation. I specialize in:</p>
+                <ul>
+                    <li><strong>Django:</strong> Full-stack web framework with ORM and admin interface</li>
+                    <li><strong>Flask:</strong> Lightweight micro-framework for REST APIs and microservices</li>
+                    <li><strong>FastAPI:</strong> Modern, fast web framework for building APIs with Python</li>
+                    <li><strong>Data Processing:</strong> Pandas, NumPy for data analysis and manipulation</li>
+                    <li><strong>Scripting:</strong> Automation, web scraping, and task scheduling</li>
+                </ul>
+                <p>I use Python to build scalable backends, automate workflows, and process data efficiently.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="skill-modal" id="databasesModal">
+        <div class="modal-content">
+            <button class="modal-close" data-modal="databasesModal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <i class="fas fa-database"></i>
+                </div>
+                <h3>Databases</h3>
+            </div>
+            <div class="modal-body">
+                <p>Database design and management is crucial for any application. I work with:</p>
+                <ul>
+                    <li><strong>MySQL:</strong> Relational database with complex queries and optimization</li>
+                    <li><strong>MongoDB:</strong> NoSQL document database for flexible, scalable storage</li>
+                    <li><strong>PostgreSQL:</strong> Advanced relational features and JSON support</li>
+                    <li><strong>Redis:</strong> In-memory data store for caching and real-time features</li>
+                    <li><strong>Database Design:</strong> Schema normalization, indexing, and query optimization</li>
+                </ul>
+                <p>I design efficient database architectures that scale with your application's needs.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="skill-modal" id="devopsModal">
+        <div class="modal-content">
+            <button class="modal-close" data-modal="devopsModal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <i class="fab fa-docker"></i>
+                </div>
+                <h3>DevOps</h3>
+            </div>
+            <div class="modal-body">
+                <p>DevOps practices streamline development and deployment workflows. My expertise includes:</p>
+                <ul>
+                    <li><strong>Docker:</strong> Containerization for consistent, portable deployments</li>
+                    <li><strong>AWS:</strong> EC2, S3, Lambda, RDS cloud infrastructure and services</li>
+                    <li><strong>CI/CD:</strong> GitHub Actions, Jenkins for automated testing and deployment</li>
+                    <li><strong>Kubernetes:</strong> Container orchestration and scaling</li>
+                    <li><strong>Monitoring:</strong> Logging, alerting, and performance tracking</li>
+                </ul>
+                <p>I implement DevOps pipelines that ensure reliable, automated software delivery.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="skill-modal" id="mobileModal">
+        <div class="modal-content">
+            <button class="modal-close" data-modal="mobileModal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>Mobile</h3>
+            </div>
+            <div class="modal-body">
+                <p>Mobile development brings your application to users' pockets. I specialize in:</p>
+                <ul>
+                    <li><strong>React Native:</strong> Cross-platform apps with native performance</li>
+                    <li><strong>Expo:</strong> Rapid development and easy deployment</li>
+                    <li><strong>Mobile UI/UX:</strong> Responsive, touch-friendly interfaces</li>
+                    <li><strong>API Integration:</strong> Connecting mobile apps to backend services</li>
+                    <li><strong>App Publishing:</strong> Play Store and App Store deployment</li>
+                </ul>
+                <p>I build mobile applications that deliver smooth, engaging user experiences on both iOS and Android.</p>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
